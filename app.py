@@ -10,5 +10,9 @@ def hola_mundo():
 def adios():
     return '¡Adiós! Gracias por visitar mi aplicación.'
 
+@app.route('/developer')
+def adios():
+    return '¡Hola! Es hora de desarrollar la aplicacion.'
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
