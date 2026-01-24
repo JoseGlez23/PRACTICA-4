@@ -6,5 +6,9 @@ app = Flask(__name__)
 def hola_mundo():
     return '¡Hola! Mi pipeline de DevOps funciona correctamente.'
 
+@app.route('/adios')
+def adios():
+    return '¡Adiós! Gracias por visitar mi aplicación.'
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
