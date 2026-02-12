@@ -18,5 +18,9 @@ def adios():
 def adios():
     return '¡Hola! He vuelto baby.'
 
+@app.route('/againNew')
+def adios():
+    return 'Ya estuvo bueno la cosa pue.'
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
